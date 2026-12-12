@@ -53,9 +53,23 @@ The system consists of five functional blocks:
 4. Overcurrent comparator
 5. MOSFET-based load control
 
+<p align="center">
+  <img src="Schematics/Block_Diagram.png" width="700" alt="System Block Diagram">
+</p>
+
 ## Circuit Diagram
 
-![Circuit Diagram](Schematics/Final_Circuit.png)
+### Initial Circuit Design
+
+<p align="center">
+  <img src="Schematics/Initial_Design.png" width="700" alt="Initial Circuit Design">
+</p>
+
+### Final Circuit Design
+
+<p align="center">
+  <img src="Schematics/Final_Circuit.jpeg" width="750" alt="Final Circuit Diagram">
+</p>
 
 ## Working Principle
 
@@ -97,7 +111,9 @@ behaviour rather than latched overcurrent shutdown.
 The circuit was assembled on a breadboard before
 being soldered onto a general-purpose perfboard.
 
-![Hardware Prototype](Hardware/Perfboard_Implementation.jpg)
+<p align="center">
+  <img src="Hardware/Perfboard_Implementation.jpeg" width="400" alt="Hardware Prototype">
+</p>
 
 ## Experimental Results
 
